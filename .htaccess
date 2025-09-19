@@ -1,0 +1,7 @@
+# Untuk PWA manifest
+AddType application/manifest+json .json
+
+# Cache control untuk manifest
+<Files "manifest.json">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+</Files>
